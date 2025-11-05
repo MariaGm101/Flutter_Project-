@@ -1,10 +1,12 @@
-# Project Name
+ #Furniture Store
 
 Project Description:
-This project is built using Flutter and aims to providing a unique user experience, selling products. 
-It features modern user interfaces, fast performance, and a responsive design that adapts to all screen sizes.
+This project is a furniture e-commerce app built using Flutter. It allows users to browse, select, and purchase furniture products easily. The app features modern and responsive UI, providing a seamless shopping experience on any device.
 
 ## Key Features:
 - Attractive and modern user interface.
+- Browse and search furniture products.
+- Add products to cart and manage orders.
+- Secure checkout and payment process.
 - Easy navigation between pages.
-- Ability to add, delete, or modify data depending on the project type.
+
